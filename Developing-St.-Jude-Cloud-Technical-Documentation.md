@@ -14,9 +14,9 @@ The following software is required for writing St. Jude Cloud technical document
 | Git | [Install](https://gist.github.com/derhuerst/1b15ff4652a867391f03) | X | | Default settings |
 | Visual Studio Code (recommended) | [Install](https://code.visualstudio.com/) | | X | |
 
-## Workspace Setup
+## Windows
 
-**Windows**
+**Setup Environment**
 
 1. Open a command prompt by clicking the Start button (bottom left corner) and typing 'cmd.exe'.
 2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
@@ -24,17 +24,7 @@ The following software is required for writing St. Jude Cloud technical document
 4. Run `cd sjcloud-docs` to change to the correct directory.
 5. Run `call make.bat install-deps` to install all of the dependencies of the project.
 
-**Mac**
-
-1. Open a terminal by pressing `<Command-Space>`, typing "Terminal", and pressing `<Enter>`.
-2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
-3. Run `git clone git@github.com:stjude/sjcloud-docs.git` to get a local copy of the repository that you can work inside.
-4. Run `cd sjcloud-docs` to change to the correct directory.
-5. Run `make install-deps` to install all of the dependencies of the project.
-
-## Develop Documentation
-
-**Windows**
+**Develop Documentation**
 
 1. Open a command prompt by clicking the Start button (bottom left corner) and typing 'cmd.exe'.
 2. Run `cd sjcloud-docs/` to change to the correct directory.
@@ -43,7 +33,18 @@ The following software is required for writing St. Jude Cloud technical document
 5. Start the Visual Studio Code editor (or your favorite editor) and open the `sjcloud-docs` folder.
 6. As you make changes to the documentation, you should see the HTML update in the browser (after reloading the page).
 
-**Mac**
+
+## Mac
+
+**Setup Environment**
+
+1. Open a terminal by pressing `<Command-Space>`, typing "Terminal", and pressing `<Enter>`.
+2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
+3. Run `git clone git@github.com:stjude/sjcloud-docs.git` to get a local copy of the repository that you can work inside.
+4. Run `cd sjcloud-docs` to change to the correct directory.
+5. Run `make install-deps` to install all of the dependencies of the project.
+
+**Develop Documentation**
 
 1. Open a terminal by pressing `<Command-Space>`, typing "Terminal", and pressing `<Enter>`.
 2. Run `cd sjcloud-docs/` to change to the correct directory.
