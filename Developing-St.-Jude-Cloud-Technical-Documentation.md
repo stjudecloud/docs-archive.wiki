@@ -8,13 +8,14 @@ The St. Jude Cloud 'technical documentation' is a set of documents that advise u
 
 The following software is required for writing St. Jude Cloud technical documentation. Please click on the install links for each of the software below and ensure that the install process completes for each. If you have questions, please visit https://stjude.cloud/contact and specify "Technical Question".
 
-| Dependency | Links | Required | Recommended | Notes |
-|---|---|:-:|:-:|---|
-| Python 3 | [Install](https://www.python.org/downloads/) | X | | Windowz: ensure you select the "Add to PATH" option |
-| Git | [Install](https://gist.github.com/derhuerst/1b15ff4652a867391f03) | X | | Default settings |
-| Visual Studio Code (recommended) | [Install](https://code.visualstudio.com/) | | X | |
+| Dependency | Links | Notes |
+|---|---|---|
+| Git | [Install](https://gist.github.com/derhuerst/1b15ff4652a867391f03) | Windows: install with default settings |
+| Python 3 | [Install](https://www.python.org/downloads/) | Windows: ensure you select the "Add to PATH" option |
+| Visual Studio Code _(Recommended)_ | [Install](https://code.visualstudio.com/) | |
+| ConEmu _(Recommended for Windows)_ | [Install](https://conemu.github.io/en/Downloads.html) | Use instead of `cmd.exe` |
 
-## Windows
+## Windows Development
 
 **Setup Environment**
 
@@ -34,7 +35,7 @@ The following software is required for writing St. Jude Cloud technical document
 6. As you make changes to the documentation, you should see the HTML update in the browser (after reloading the page).
 
 
-## Mac
+## Mac/Linux Development
 
 **Setup Environment**
 
