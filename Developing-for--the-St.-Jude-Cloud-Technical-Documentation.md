@@ -4,13 +4,23 @@ The St. Jude Cloud 'technical documentation' is a set of documents that advise u
 
 # Development Process
 
-## Setup
+## Dependency installation
 
 The following software is required for writing St. Jude Cloud technical documentation. Please click on the install links for each of the software below and ensure that the install process completes for each. If you have questions, please visit https://stjude.cloud/contact and specify "Technical Question".
 
 * Python 3: [Install](https://www.python.org/downloads/)
 * Git: [Install](https://gist.github.com/derhuerst/1b15ff4652a867391f03)
 * Visual Studio Code (recommended): [Install](https://code.visualstudio.com/) 
+
+## Workspace setup
+
+### Windows
+
+TODO
+
+### Mac
+
+TODO
 
 # Writing Documentation
 
