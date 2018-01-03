@@ -1,3 +1,5 @@
-# Table of Contents
+# Home
 
-1. [Developing St. Jude Cloud Technical Documentation](https://github.com/stjude/sjcloud-docs/wiki/Developing-St.-Jude-Cloud-Technical-Documentation)
+To develop for the St. Jude Cloud documentation, follow these guides in order.
+
+1. [Setup Enviroment](Setup-Environment)
