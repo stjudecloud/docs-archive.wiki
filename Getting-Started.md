@@ -56,7 +56,7 @@ Please ensure that you have finished the "Setup Environment" pages above.
 3. Start the Visual Studio Code editor (or your favorite editor) and open the `sjcloud-docs` folder.
 4. As you make changes to the documentation, you should see the HTML update in the browser (after reloading the page).
 
-### Build a Static Site
+#### Build a Static Site
 
 Please ensure that you have finished the "Setup Environment" pages above.
 
