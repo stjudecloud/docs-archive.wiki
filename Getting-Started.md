@@ -26,16 +26,20 @@ Writing documentation for St. Jude Cloud looks a little different based on wheth
 2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
 3. Run `git clone git@github.com:stjude/sjcloud-docs.git` to get a local copy of the repository that you can work inside.
 4. Run `cd sjcloud-docs` to change to the correct directory.
-5. Run `call make.bat install-deps` to install all of the dependencies of the project.
+5. Run `pip install -r requirements.txt` to install all of the dependencies of the project.
 
 #### Writing Documentation
 
-1. Open a command prompt by clicking the Start button (bottom left corner) and typing 'cmd.exe'.
-2. Run `cd sjcloud-docs/` to change to the correct directory.
-3. Run `call make.bat livehtml`. This command will run in the background for as long as you are developing the documentation.
-4. If it does not open up automatically after 10 or so seconds, open your web browser to `http://localhost:8000`. You should see the documentation rendered as an HTML page.
-5. Start the Visual Studio Code editor (or your favorite editor) and open the `sjcloud-docs` folder.
-6. As you make changes to the documentation, you should see the HTML update in the browser (after reloading the page).
+1. In the `sjcloud-docs` directory, Run `mkdocs serve`. This command will run in the background for as long as you are developing the documentation.
+2. If it does not open up automatically after 10 or so seconds, open your web browser to `http://localhost:8000`. You should see the documentation rendered as an HTML page.
+3. Start the Visual Studio Code editor (or your favorite editor) and open the `sjcloud-docs` folder.
+4. As you make changes to the documentation, you should see the HTML update in the browser (after reloading the page).
+
+#### Build a Static Site
+
+Please ensure that you have finished the "Setup Environment" pages above.
+
+1. In the `sjcloud-docs` directory, run the `mkdocs build` command. Unless you specify otherwise, the site will be built to a directory called "site".
 
 ### Mac/Linux
 
