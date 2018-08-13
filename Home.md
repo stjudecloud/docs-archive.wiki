@@ -1,6 +1,5 @@
-# Home
+# Table of Contents
 
-To develop for the St. Jude Cloud documentation, follow these guides in order.
-
-1. [Setup Enviroment](Setup-Environment)
-2. [Documentation Guidelines](Documentation-Guidelines)
+* [Getting Started](Setup-Environment)
+* [Documentation Guidelines](Documentation-Guidelines)
+* [Documentation Roadmap](Documentation-Roadmap)
