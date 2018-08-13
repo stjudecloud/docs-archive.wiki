@@ -1,6 +1,8 @@
-# Dependencies
+This repository is the place where all St. Jude Cloud documentation lives or will eventually live. The St. Jude Cloud documentation is built using [mkdocs](https://www.mkdocs.org/) as the site generation package and a modified version of the [mkdocs-material](https://github.com/squidfunk/mkdocs-material) theme. All changes to the documentation are processed through [GitHub Pull Requests](https://guides.github.com/introduction/flow/), the same way as many open source projects operate. We welcome pulls from anyone in the community. If you have questions, please [contact us](https://stjude.cloud/contact).
 
-The following software is required for writing St. Jude Cloud technical documentation. Please click on the install links for each of the software below and ensure that the install process completes for each. If you have questions, please [contact us](https://stjude.cloud/contact).
+## Dependencies
+
+The following software is required for writing St. Jude Cloud technical documentation. Please click on the install links for each of the software below and ensure that the install process completes for each.
 
 | Dependency | Links | Notes |
 |---|---|---|
@@ -9,9 +11,9 @@ The following software is required for writing St. Jude Cloud technical document
 | Visual Studio Code _(Recommended)_ | [Install](https://code.visualstudio.com/) | |
 | ConEmu _(Recommended for Windows)_ | [Install](https://conemu.github.io/en/Downloads.html) | Use instead of `cmd.exe` |
 
-# Windows
+## Windows
 
-**Setup Environment**
+### Setup Environment
 
 1. Open a command prompt by clicking the Start button (bottom left corner) and typing 'cmd.exe'.
 2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
@@ -19,7 +21,7 @@ The following software is required for writing St. Jude Cloud technical document
 4. Run `cd sjcloud-docs` to change to the correct directory.
 5. Run `call make.bat install-deps` to install all of the dependencies of the project.
 
-**Develop Documentation**
+### Develop Documentation
 
 1. Open a command prompt by clicking the Start button (bottom left corner) and typing 'cmd.exe'.
 2. Run `cd sjcloud-docs/` to change to the correct directory.
@@ -29,9 +31,9 @@ The following software is required for writing St. Jude Cloud technical document
 6. As you make changes to the documentation, you should see the HTML update in the browser (after reloading the page).
 
 
-# Mac/Linux
+## Mac/Linux
 
-**Setup Environment**
+### Setup Environment
 
 1. Open a terminal by pressing `<Command-Space>`, typing "Terminal", and pressing `<Enter>`.
 2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
@@ -39,7 +41,7 @@ The following software is required for writing St. Jude Cloud technical document
 4. Run `cd sjcloud-docs` to change to the correct directory.
 5. Run `pip install -r requirements.txt` to install all of the necessary Python dependencies. 
 
-**Develop Documentation**
+### Develop Documentation
 
 Please ensure that you have finished the "Setup Environment" pages above.
 
@@ -48,7 +50,7 @@ Please ensure that you have finished the "Setup Environment" pages above.
 3. Start the Visual Studio Code editor (or your favorite editor) and open the `sjcloud-docs` folder.
 4. As you make changes to the documentation, you should see the HTML update in the browser (after reloading the page).
 
-**Build Documentation**
+### Build Documentation
 
 Please ensure that you have finished the "Setup Environment" pages above.
 
