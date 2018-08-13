@@ -15,8 +15,8 @@ The following software is required for writing St. Jude Cloud technical document
 
 Writing documentation for St. Jude Cloud looks a little different based on whether you are on a Windows machine, a Mac machine, or a Linux machine. If you are not familiar with developing documentation using `mkdocs` please click the appropriate platform below and execute the steps in the order listed.
 
-* [Windows]()
-* [Mac/Linux]()
+* [Windows](#windows)
+* [Mac/Linux](#maclinux)
 
 ### Windows
 
