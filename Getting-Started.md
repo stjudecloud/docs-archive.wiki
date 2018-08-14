@@ -24,9 +24,10 @@ Writing documentation for St. Jude Cloud looks a little different based on wheth
 
 1. Open a command prompt by clicking the Start button and typing `cmd.exe` (or `conemu.exe`, if you are using the recommended terminal program).
 2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
-3. Run `git clone git@github.com:stjude/sjcloud-docs.git` to get a local copy of the repository that you can work inside.
-4. Run `cd sjcloud-docs` to change to the correct directory.
-5. Run `pip install -r requirements.txt` to install all of the dependencies of the project.
+3. If you have not already, follow [this guide](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) to configure your GitHub account with an SSH key. You will also need to [authorize your ssh key to work with SAML](https://help.github.com/articles/authorizing-an-ssh-key-for-use-with-a-saml-single-sign-on-organization/).
+4. Run `git clone git@github.com:stjude/sjcloud-docs.git` to get a local copy of the repository that you can work inside.
+5. Run `cd sjcloud-docs` to change to the correct directory.
+6. Run `pip install -r requirements.txt` to install all of the dependencies of the project.
 
 #### Writing Documentation
 
@@ -47,9 +48,10 @@ Please ensure that you have finished the "Setup Environment" pages above.
 
 1. Open a terminal by pressing `<Command-Space>`, typing "Terminal", and pressing `<Enter>`.
 2. Type `git` and press `<Enter>`. You should see a long usage guide as output. If you see something resembling 'command not found', please ensure that you've installed `git` correctly.
-3. Run `git clone git@github.com:stjude/sjcloud-docs.git` to get a local copy of the repository that you can work inside.
-4. Run `cd sjcloud-docs` to change to the correct directory.
-5. Run `pip install -r requirements.txt` to install all of the necessary Python dependencies. 
+3. If you have not already, follow [this guide](https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/) to configure your GitHub account with an SSH key. You will also need to [authorize your ssh key to work with SAML](https://help.github.com/articles/authorizing-an-ssh-key-for-use-with-a-saml-single-sign-on-organization/).
+4. Run `git clone git@github.com:stjude/sjcloud-docs.git` to get a local copy of the repository that you can work inside.
+5. Run `cd sjcloud-docs` to change to the correct directory.
+6. Run `pip install -r requirements.txt` to install all of the necessary Python dependencies. 
 
 #### Writing Documentation
 
